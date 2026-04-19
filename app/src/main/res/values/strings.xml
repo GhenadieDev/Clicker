@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Clicker</string>
+    <string name="count">Count: %s</string>
+    <string name="click">Click</string>
+</resources>
